@@ -6,7 +6,7 @@
 - 人間側が必要な作業 (ブラウザでの設定など) が発生した場合は、手を止め、ユーザーに作業を依頼してください。その際は、ユーザーにわかりやすいように、必要な作業内容を説明してください。
 - 英語文章を書くときはem dashの使用を禁止します。
 - **bold** や __bold__ 記法の記述を禁止します。
-- nodeのパッケージマネージャにはyarnを使用する。
+- nodeのパッケージマネージャは、リポジトリに lockfile があればそれに合わせる。lockfile が無いときと複数あるときは、yarnを使用する。
 
 <!-- context7 -->
 Use the `ctx7` CLI to fetch current documentation whenever the user asks about a library, framework, SDK, API, CLI tool, or cloud service -- even well-known ones like React, Next.js, Prisma, Express, Tailwind, Django, or Spring Boot. This includes API syntax, configuration, version migration, library-specific debugging, setup instructions, and CLI tool usage. Use even when you think you know the answer -- your training data may not reflect recent changes. Prefer this over web search for library docs.
